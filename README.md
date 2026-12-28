@@ -274,6 +274,7 @@ A curated list of awesome things related to Vue 3
 - [Sneat-free-vuetify-nuxtjs-admin-template](https://github.com/themeselection/sneat-vuetify-nuxtjs-admin-template-free) - Open Source NuxtJS admin template based on latest Vuetify, NuxtJS 3, Vue 3 & Typescript for developing responsive web apps with ease.
 - [YummyAdmin](https://github.com/doroudi/YummyAdmin) - 📈 Totaly free Vue 3 Dashboard template based on NaiveUI, Typescript, MSW, Tailwindcss, multilanguage, fully RTL support and production ready.
 - [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Real-time monitoring dashboard for OpenClaw AI agents — token usage, session tracking, 7-day trends.
+- [DooTask](https://github.com/kuaifan/dootask) - Open-source self-hosted team collaboration and project management platform built with Vue 3 and Laravel 13, featuring Kanban boards, Gantt charts, encrypted team chat, collaborative documents, mind maps, and MCP support (AGPL-3.0, [demo](https://demo.dootask.com)).
 
 ## Tools
 
